@@ -1,0 +1,94 @@
+.chat-list {
+  flex: 1;
+  overflow-y: auto;
+  background-color: #ffffff;
+}
+
+.chat-list-header {
+  background-color: #008069;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.chat-list-header-actions {
+  display: flex;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.chat-list-header-icon {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  color: #ffffff;
+  opacity: 0.9;
+}
+
+.chat-list-header-icon:hover {
+  opacity: 1;
+}
+
+.chat-list-search {
+  padding: 8px 16px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e9edef;
+}
+
+.chat-list-search-input {
+  width: 100%;
+  padding: 9px 12px 9px 36px;
+  border: none;
+  border-radius: 8px;
+  background-color: #f0f2f5;
+  font-size: 14px;
+  outline: none;
+  color: #41525d;
+}
+
+.chat-list-search-input::placeholder {
+  color: #667781;
+}
+
+.chat-list-search-wrapper {
+  position: relative;
+}
+
+.chat-list-search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #667781;
+  font-size: 16px;
+}
+
+.chat-list-items {
+  overflow-y: auto;
+  flex: 1;
+}
+
+/* Scrollbar styling */
+.chat-list::-webkit-scrollbar,
+.chat-list-items::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-list::-webkit-scrollbar-track,
+.chat-list-items::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.chat-list::-webkit-scrollbar-thumb,
+.chat-list-items::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 3px;
+}
+
+.chat-list::-webkit-scrollbar-thumb:hover,
+.chat-list-items::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.3);
+}
+
